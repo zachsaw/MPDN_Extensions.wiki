@@ -4,8 +4,7 @@
 
 ## Player
 
-# Examples
-## Scripting
+# Scripting
 [Render Scripts](Render Scripts)
 
 
