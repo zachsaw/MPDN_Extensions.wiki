@@ -1,15 +1,14 @@
-# Render Scripts
 One of the interesting feature of MPDN added in the version v2.25.17 is the possibility to create your own Render Script directly in the player using JavaScript
 
 All functions that the 'rs' script can access are available in the Clip and Host classes (see [Mpdn.ScriptedRenderChain.ScriptHelpers.cs](https://github.com/zachsaw/MPDN_Extensions/blob/master/Extensions/RenderScripts/Mpdn.ScriptedRenderChain.ScriptHelpers.cs)). 'Clip' is available via the 'input' object while 'Host' is 'host'. There's also a "Debug.Output" function that allows you to dump debug messages to the DbgView app.
-## References
+# References
 
     input.FileName          // returns the full path and file name of the video file
     input.FrameRateHz       // returns the fps of your video
     input.SourceSize.Width  // returns video source width
     host.ExePath            // returns the folder name of which MPDN's executable file resides 
 
-## Render Methods
+# Render Methods
 	Lut3DColorCorrection    
 	ImageProcessor    
 	Preset
@@ -21,7 +20,7 @@ All functions that the 'rs' script can access are available in the Clip and Host
 	OclNNedi3    // OpenCL version of NNEDI3
 	SuperChromaRes    
 	SuperRes  
-## Example
+# Example
 This is a rewrite of the CustomRenderer using the Render Scripting
 ```javascript
 // Example render script
