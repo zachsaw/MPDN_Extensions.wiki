@@ -6,7 +6,7 @@
 
 # Examples
 ## Scripting
-[Render Scripts](render_scripts)
+[Render Scripts](Render Scripts)
 
 
 
