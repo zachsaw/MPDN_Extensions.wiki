@@ -1,4 +1,5 @@
 # Extensions
+[Methods of PlayerControl](PlayerControl)
 
 ## Renders
 
