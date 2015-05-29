@@ -11,6 +11,8 @@ For example, _if_ `NeedsUpscaling` _use preset_ `My Upscale Chain`.
 It is just as simple to write one that takes effect when downscaling is required.
 _If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`.
 
+You can also use `and` `or` in the conditional statement. For example, _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width == 1280` _use preset_ `NEDI` activates NEDI preset if the source clip has a frame rate of 23.0 - 23.99999Hz (which coincidentally matches 23.976Hz) and a width 1280 pixels.
+
 These are the supported keywords and their types,
 
     FileName         : string 
@@ -23,5 +25,9 @@ These are the supported keywords and their types,
     ChromaSize       : Size   
     AspectRatio      : Point  
     FrameRateHz      : double 
+    
+    where,
+        Size { X, Y }
+        Point { X, Y }
 
 _More to follow..._
