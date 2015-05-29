@@ -6,7 +6,8 @@
 ## Player
 
 # Scripting
-[Render Scripts](Render Scripts)
+[Scripted Render Chain](Scripted Render Chain)
+[The Conditional Render Script](The Conditional Render Script)
 
 
 
