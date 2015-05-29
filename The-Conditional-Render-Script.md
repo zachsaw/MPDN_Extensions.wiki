@@ -1,12 +1,12 @@
 ### What is the Conditional render script?
 
-The Contidional render script allows you to let MPDN automatically choose a preset when certain conditions are met. Based on this, you can do things like create profiles based on frame rate / resolution etc. or even downscale in linear light with any scaler of your choice without having to use the Scripted Render Chain.
+The Contidional render script allows you to let MPDN automatically choose a [preset](Script Group) when certain conditions are met. Based on this, you can do things like create profiles based on frame rate / resolution etc. or even downscale in linear light with any scaler of your choice without having to use the Scripted Render Chain.
 
 ### What is a conditional statement?
 
 You use a conditional statement when you want to perform different actions for different decisions.
 For example, _if_ `NeedsUpscaling` _use preset_ `My Upscale Chain`.
-`My Upscale Chain` is a preset that you first create in Script Group -> Modify List.
+`My Upscale Chain` is a preset that you first create in [Script Group](Script Group) -> Modify List.
 
 It is just as simple to write one that takes effect when downscaling is required.
 _If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`.
