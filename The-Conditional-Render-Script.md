@@ -18,6 +18,9 @@ This takes care of HD materials but what if we want to make MPDN automatically u
 Your render chain would look something like this:
 ![Chain of Conditionals](http://i.imgur.com/ofMsbd9.png)
 
+You can even use conditionals for just the scaling part of the render chain. For example, you could have a chain that goes SuperChromaRes -> Deband -> Conditionals -> ImageProcessor.
+![Chain with Conditionals](http://i.imgur.com/747ZKXl.png)
+
 These are the supported keywords and their types,
 
     FileName         : string 
