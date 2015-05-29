@@ -13,6 +13,8 @@ _If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`.
 
 You can also use `and` `or` in the conditional statement. For example, _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width >= 1280` _use preset_ `NEDI` activates NEDI preset if the source clip has a frame rate of 23.0 - 23.99999Hz (which coincidentally matches 23.976Hz) and a width of 1280 pixels or more (i.e. HD materials).
 
+This takes care of HD materials but what if we want to make MPDN automatically use NNEDI3 for lower resolutions? That's easy. Just add another conditional to your [render chain](Render Chain) that goes _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width < 1280` _use preset_ `OclNNEDI3`.
+
 These are the supported keywords and their types,
 
     FileName         : string 
