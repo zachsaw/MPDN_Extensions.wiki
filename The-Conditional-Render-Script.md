@@ -5,11 +5,11 @@ The Contidional render script allows you to let MPDN automatically choose a pres
 ### What is a conditional statement?
 
 You use a conditional statement when you want to perform different actions for different decisions.
-For example, `if NeedsUpscaling` use preset `My Upscale Chain`.
-`My Upscale Chain` is a preset that you first create in `Script Group`, `Modify List`.
+For example, _if_ `NeedsUpscaling` _use preset_ `My Upscale Chain`.
+`My Upscale Chain` is a preset that you first create in Script Group -> Modify List.
 
 It is just as simple to write one that takes effect when downscaling is required.
-`If NeedsDownscaling` use preset `My Downscale Chain`.
+_If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`.
 
 These are the supported keywords and their types,
 
