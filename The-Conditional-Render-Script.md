@@ -9,7 +9,7 @@ For example, _if_ `NeedsUpscaling` _use preset_ `My Upscale Chain`.
 `My Upscale Chain` is a preset that you first create in [Script Group](Script Group) -> Modify List.
 
 It is just as simple to write one that takes effect when downscaling is required.
-_If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`.
+_If_ `NeedsDownscaling` _use preset_ `My Downscale Chain`. Within this downscale chain, you can add your ImageProcessor (ConvertToLinearLight.hlsl), Resizer (to 100% target) and ImageProcessor (ConvertToGammaLight.hlsl) scripts to do linear light scaling.
 
 You can also use `and` `or` in the conditional statement. For example, _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width >= 1280` _use preset_ `NEDI` activates NEDI preset if the source clip has a frame rate of 23.0 - 23.99999Hz (which coincidentally matches 23.976Hz) and a width of 1280 pixels or more (i.e. HD materials).
 
