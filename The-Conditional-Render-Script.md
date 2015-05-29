@@ -15,6 +15,9 @@ You can also use `and` `or` in the conditional statement. For example, _if_ `Mat
 
 This takes care of HD materials but what if we want to make MPDN automatically use NNEDI3 for lower resolutions? That's easy. Just add another conditional to your [render chain](Script Chain) that goes _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width < 1280` _use preset_ `OclNNEDI3`.
 
+Your render chain would look something like this:
+![Chain of Conditionals](http://i.imgur.com/ofMsbd9.png)
+
 These are the supported keywords and their types,
 
     FileName         : string 
