@@ -1,1 +1,1 @@
-placeholder
+The Script Group script allows you to create presets and allows you to use them via hotkeys or in the [Conditional Script](The Conditional Render Script).
