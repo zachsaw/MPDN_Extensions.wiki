@@ -29,6 +29,6 @@ These are the supported keywords and their types,
     FrameRateHz      : double 
     
     where,
-        Size { X, Y }
+        Size { Width, Height }
         Point { X, Y }
 
