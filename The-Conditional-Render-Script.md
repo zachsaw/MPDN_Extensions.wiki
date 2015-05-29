@@ -23,6 +23,7 @@ You can even use conditionals for just the scaling part of the render chain. For
 
 These are the supported keywords and their types,
 
+```JavaScript
     FileName         : string   // Video file name with full path
     Interlaced       : bool     // Is the video interlaced?
     NeedsUpscaling   : bool     // Does it need upscaling?
@@ -36,4 +37,4 @@ These are the supported keywords and their types,
     
     where,
         Size { Width, Height }
-        Point { X, Y }
+        Point { X, Y }```
