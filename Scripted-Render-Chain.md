@@ -1,4 +1,4 @@
-One of the interesting feature of MPDN added in the version v2.25.17 is the possibility to create your own Render Script directly in the player using JavaScript
+One of the interesting feature of MPDN added in the version v2.25.17 is the possibility to create your own Render Script directly in the player using JavaScript.
 
 All functions that the 'rs' script can access are available in the Clip and Host classes (see [Mpdn.ScriptedRenderChain.ScriptHelpers.cs](https://github.com/zachsaw/MPDN_Extensions/blob/master/Extensions/RenderScripts/Mpdn.ScriptedRenderChain.ScriptHelpers.cs)). 'Clip' is available via the 'input' object while 'Host' is 'host'. There's also a "Debug.Output" function that allows you to dump debug messages to the DbgView app.
 # References
