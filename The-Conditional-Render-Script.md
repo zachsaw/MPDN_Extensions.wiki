@@ -32,4 +32,3 @@ These are the supported keywords and their types,
         Size { X, Y }
         Point { X, Y }
 
-_More to follow..._
