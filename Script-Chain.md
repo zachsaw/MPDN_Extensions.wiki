@@ -1,0 +1,1 @@
+The Script Chain script allows you to add a series of render scripts in a chain (called a render chain).
