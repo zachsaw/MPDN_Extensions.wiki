@@ -12,6 +12,7 @@ It is just as simple to write one that takes effect when downscaling is required
 `If NeedsDownscaling` use preset `My Downscale Chain`.
 
 These are the supported keywords and their types,
+
     FileName         : string 
     Interlaced       : bool   
     NeedsUpscaling   : bool   
