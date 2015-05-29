@@ -23,16 +23,16 @@ You can even use conditionals for just the scaling part of the render chain. For
 
 These are the supported keywords and their types,
 
-    FileName         : string 
-    Interlaced       : bool   
-    NeedsUpscaling   : bool   
-    NeedsDownscaling : bool   
-    TargetSize       : Size   
-    SourceSize       : Size   
-    LumaSize         : Size   
-    ChromaSize       : Size   
-    AspectRatio      : Point  
-    FrameRateHz      : double 
+    FileName         : string   // Video file name with full path
+    Interlaced       : bool     // Is the video interlaced?
+    NeedsUpscaling   : bool     // Does it need upscaling?
+    NeedsDownscaling : bool     // Does it need downscaling?
+    TargetSize       : Size     // Target window size (resolution)
+    SourceSize       : Size     // Video resolution
+    LumaSize         : Size     // Luma resolution
+    ChromaSize       : Size     // Chroma resolution
+    AspectRatio      : Point    // Aspect ratio of the video
+    FrameRateHz      : double   // Frame rate in Hz
     
     where,
         Size { Width, Height }
