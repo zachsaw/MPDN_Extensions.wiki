@@ -1,1 +1,1 @@
-placeholder
+The Render Chain script allows you to add a series of render scripts in a chain.
