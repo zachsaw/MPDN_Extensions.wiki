@@ -48,6 +48,7 @@ These are the supported keywords and their types,
     ChromaSize       : Size     // Chroma resolution
     AspectRatio      : Point    // Aspect ratio of the video
     FrameRateHz      : double   // Frame rate in Hz
+    SourceBitDepth   : int      // Bit depth of your video
     
     where,
         Size { Width, Height }
