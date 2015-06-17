@@ -30,10 +30,10 @@ That's easy. Just add another conditional to your [render chain](Script Chain) t
 _if_ `Math.floor(FrameRateHz) == 23 and SourceSize.Width < 1280` _use_ `OpenCL NNEDI3`.  
 
 Your render chain would look something like this:  
-_to be updated_
+![Conditionally choose between NEDI / NNEDI3](http://i.imgur.com/bxjmacK.png)
 
 You can even use conditionals for just the scaling part of the render chain. For example, you could have a chain that goes SuperChromaRes -> Deband -> Conditionals -> ImageProcessor.  
-_to be updated_
+![Mixing conditionals with standard scripts](http://i.imgur.com/t3EXWtw.png)
 
 These are the supported keywords and their types,
 
