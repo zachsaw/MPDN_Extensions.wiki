@@ -24,7 +24,7 @@ You can add adjustments for more video types by simply adding another row.
 
 #### Example: 23.976 FPS Video on a 24Hz Display
 
-Since this has been the most asked about use case in the forum, we will start with it.
+Since this has been the most asked use case in the forum, we will start with it.
 
 1. Set your display refresh rate to 24Hz
 1. Run your 23.976 FPS video for 5 minutes (make sure you don't seek / pause -- just let it run continuously)
