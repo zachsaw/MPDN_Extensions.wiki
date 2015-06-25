@@ -6,6 +6,12 @@ Most avid HTPC users would have heard of ReClock. It was an attempt to solve the
 
 Rate Tuner aims to give MPDN users the main benefits of ReClock without any of these problems.
 
+### Rate Tuner vs Fluid Motion
+
+While Fluid Motion serves the same purpose (to remove stutter caused by rate mismatch), it is not as "pure" as running the video at your display's native refresh rate. How is it not "pure" is beyond the purpose of this article but one important feature you'd be missing out on would be the frame rate conversion (FRC) feature of your TV. Samsung call it Clear Motion Rate (CMR), Sony call it MotionFlow, LG call it TruMotion...
+
+As such, Fluid Motion should only be used as a last resort if you want the perfect HTPC experience.
+
 ### How to Use Rate Tuner
 
 The general steps are as follows (you should really try to understand this before going to the specific use-cases / examples).
@@ -35,11 +41,13 @@ Since this has been the most asked use case in the forum, we will start with it.
 
 If your video has a frame rate of 24.000 FPS, you'll need to enter "p24" as the video type instead. "p23" matches anything from 23.000 to 23.999 FPS while "p24" matches anything from 24.000 to 24.999. Similarly, "p25" matches anything from 25.000 to 25.999 and so on.
 
+Now that you have your video frame rate perfectly in-sync with your display refresh rate, you can now enable your TV's FRC feature. With absolutely no repeated / dropped frames, your TV's FRC feature won't interpolate the wrong frames - in other words, the FRC feature will work in its most ideal condition.
+
 #### Example: 23.976 FPS Video on a 25Hz Display
 
-If you have a display capable of 25Hz but not 24Hz, you can still use the same steps as above to run your 23.976 FPS video as 25 FPS so you don't get any dropped / repeated frames. Most TVs don't support 25Hz but can do 50Hz. In which case, all you have to do is manually divide your Display Rate value by 2 in the calculator. This will give you 25 FPS on a 50Hz display - i.e. each frame will be "shown" exactly twice, giving you the impression that your display is running at 25Hz.
+If you have a display capable of 25Hz but not 24Hz, you can still use the same steps as above to run your 23.976 FPS video as 25 FPS so you don't get any dropped / repeated frames. This is exactly what [PAL conversion](http://sandbox.slysoft.com/palspeedup/index.html) does. Most TVs don't support 25Hz but can do 50Hz. In which case, all you have to do is manually divide your Display Rate value by 2 in the calculator. This will give you 25 FPS on a 50Hz display - i.e. each frame will be "shown" exactly twice, giving you the impression that your display is running at 25Hz.
 
-What this means is, you can disable fluid motion and still have perfectly fluid video playback. For the 24Hz refresh rate case, you can now enable your TV's FRC feature. With absolutely no repeated / dropped frames, your TV's FRC feature won't interpolate the wrong frames - in other words, the FRC feature will work in its most ideal condition.
+What this means is, you can disable fluid motion and still have perfectly fluid video playback.
 
 #### Example: 23.976 FPS Video on a 60Hz Display
 
