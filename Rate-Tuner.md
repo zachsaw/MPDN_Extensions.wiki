@@ -37,7 +37,7 @@ If your video has a frame rate of 24.000 FPS, you'll need to enter "p24" as the 
 
 #### Example: 23.976 FPS Video on a 25Hz Display
 
-If you have a display capable of 25Hz, you can use the same steps as above to run your 23.976 FPS video as 25 FPS so you don't get any dropped / repeated frames. Most TVs don't support 25Hz but can do 50Hz. In which case, all you have to do is manually divide your Display Rate value by 2 in the calculator. This will give you 25 FPS on a 50Hz display - i.e. each frame will be "shown" exactly twice, giving you the impression that your display is running at 25Hz.
+If you have a display capable of 25Hz but not 24Hz, you can still use the same steps as above to run your 23.976 FPS video as 25 FPS so you don't get any dropped / repeated frames. Most TVs don't support 25Hz but can do 50Hz. In which case, all you have to do is manually divide your Display Rate value by 2 in the calculator. This will give you 25 FPS on a 50Hz display - i.e. each frame will be "shown" exactly twice, giving you the impression that your display is running at 25Hz.
 
 What this means is, you can disable fluid motion and still have perfectly fluid video playback. For the 24Hz refresh rate case, you can now enable your TV's FRC feature. With absolutely no repeated / dropped frames, your TV's FRC feature won't interpolate the wrong frames - in other words, the FRC feature will work in its most ideal condition.
 
