@@ -1,7 +1,7 @@
 ### User Guide
 
 #### Player Extensions
-[Rate Tuner](Rate Tuner) - The Reclock alternative
+[Rate Tuner](Rate Tuner) - The ReClock alternative
 
 #### Render Scripts
 [Script Chain](Script Chain)  
