@@ -29,7 +29,7 @@ Since this has been the most asked use case in the forum, we will start with it.
 1. Set your display refresh rate to 24Hz
 1. Run your 23.976 FPS video for 5 minutes (make sure you don't seek / pause -- just let it run continuously)
 1. Once you have let it run for 5 minutes, open the calculator with the video still running
-1. At this point, the calculator will give you very accurate values which will make your 23.976FPS input run at exactly at your display refresh rate
+1. At this point, the calculator will give you very accurate values which will make your 23.976 FPS input run at exactly at your display refresh rate
 1. Copy the result and paste it into the "Speed %" column
 1. Enter "p23" (without quotes) as the "Video Type"
 
