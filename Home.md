@@ -5,6 +5,9 @@
 
 #### Render Scripts
 
+##### Chroma Scaling
+[SuperChromaRes](SuperChromaRes)
+
 ##### Scaling
 [DXVA HD Scaler](DXVA HD Scaler)
 
