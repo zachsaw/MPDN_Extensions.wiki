@@ -10,4 +10,4 @@ That said, Intel by far has the best DXVA HD scaling quality. It would appear th
 
 ### Limitations
 
-DXVA HD only accepts 8-bit input and output - at least for all the hardware tested so far (do let us know otherwise) - so your image will be converted to 8-bit for scaling. Depending on how you configure MPDN's rendering pipeline, this may or may not be a problem. In very basic usage patterns, decimating bits could be negligible but if you want maximum quality, you should give this one a pass.
+DXVA HD only accepts 8-bit input and output - at least for all the hardware tested so far (do let us know otherwise) - so your image will be converted to 8-bit for scaling. You'll likely get banding issues.
