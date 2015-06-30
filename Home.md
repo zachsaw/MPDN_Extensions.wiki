@@ -8,6 +8,9 @@
 ##### Scaling
 [DXVA HD Scaler](DXVA HD Scaler)
 
+##### Upscaling
+[SuperRes](SuperRes)
+
 ##### Meta
 [Script Chain](Script Chain)  
 [Script Group](Script Group)  
