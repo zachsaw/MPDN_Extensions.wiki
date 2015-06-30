@@ -4,6 +4,11 @@
 [Rate Tuner](Rate Tuner) - The ReClock alternative
 
 #### Render Scripts
+
+##### Scaling
+[DXVA HD Scaler](DXVA HD Scaler)
+
+##### Meta
 [Script Chain](Script Chain)  
 [Script Group](Script Group)  
 [Scripted Render Chain](Scripted Render Chain)  
