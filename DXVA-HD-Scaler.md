@@ -6,7 +6,7 @@ Older drivers / GPUs may not support DXVA HD scaling at all. When this happens, 
 
 Currently it would appear that all 3 major GPU vendors (Nvidia, AMD and Intel) do not implement different algorithms for the 3 different settings provided by DXVA HD API - Normal, Speed and Quality. This may change in the future so if you find changing scaling mode makes a difference to your image, do let us know.
 
-That said, Intel by far has the best DXVA HD scaling quality. It would appear that Nvidia and AMD both use hardware bilinear scaling. However, being the "best" doesn't mean it's any good. From a brief comparison, it's exactly the same as MPDN's Bicubic scaler with 100 sharpness (without anti-ringing). In fact, its cost of scaling is about the same too (DXVA HD version is a fraction cheaper to run).
+That said, Intel by far has the best DXVA HD scaling quality. It would appear that Nvidia and AMD both use hardware bilinear scaling. However, being the "best" doesn't mean it's any good. From a brief comparison, it's exactly the same as MPDN's Bicubic scaler with 100 sharpness (without anti-ringing). In fact, the cost of scaling is about the same too (DXVA HD version is a fraction cheaper to run).
 
 ### Limitations
 
