@@ -12,6 +12,7 @@
 [DXVA HD Scaler](DXVA HD Scaler)
 
 ##### Upscaling
+[NEDI](Nedi)
 [SuperRes](SuperRes)
 
 ##### Meta
