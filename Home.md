@@ -1,5 +1,7 @@
 ### User Guide
 
+Support site for [Support site for Media Player .NET - MPDN.](http://forum.doom9.org/showthread.php?t=171120).
+
 #### Player Extensions
 [Rate Tuner](Rate Tuner) - The ReClock alternative
 
