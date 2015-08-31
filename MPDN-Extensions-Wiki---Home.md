@@ -1,6 +1,6 @@
 ### User Guide
 
-[Media Player .NET - MPDN website](http://www.zachsaw.com/mpdn/)
+[Media Player .NET - MPDN website](http://www.zachsaw.com/mpdn/)  
 Support site for [Media Player .NET - MPDN](http://forum.doom9.org/showthread.php?t=171120).
 
 #### Player Extensions
