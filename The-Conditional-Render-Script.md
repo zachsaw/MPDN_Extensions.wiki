@@ -49,6 +49,9 @@ These are the supported keywords and their types,
     AspectRatio      : Point    // Aspect ratio of the video
     FrameRateHz      : double   // Frame rate in Hz
     SourceBitDepth   : int      // Bit depth of your video
+    ScalingFactorX   : double   // Horizontal scaling factor
+    ScalingFactorY   : double   // Vertical scaling factor
+    ScalingFactor    : double   // Geometric mean of horizontal and vertical scaling factors
     
     where,
         Size { Width, Height }
